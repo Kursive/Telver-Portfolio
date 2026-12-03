@@ -1,0 +1,103 @@
+.row {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--col-gap);
+  align-items: end;
+}
+
+.media {
+  grid-column: 1 / 9;
+  grid-row: 1;
+}
+
+.text {
+  grid-column: 9 / 13;
+  grid-row: 1;
+  padding-bottom: var(--s-2);
+  container-type: inline-size; /* the title is sized to this column, see .title */
+}
+
+.row[data-flipped='true'] .media {
+  grid-column: 5 / 13;
+}
+
+.row[data-flipped='true'] .text {
+  grid-column: 1 / 5;
+}
+
+.coverLink {
+  display: block;
+}
+
+.index {
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  letter-spacing: 0.08em;
+  color: var(--accent-2);
+}
+
+.title {
+  margin-top: var(--s-3);
+  font-family: var(--font-display);
+  /* sized to the 4-column text cell (cqw) so the longest name, "Ели-Estate", never runs under the cover */
+  font-size: clamp(2.2rem, 14cqw, 4.8rem);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 0.98;
+  white-space: nowrap;
+}
+
+.title a {
+  transition: color var(--t-base) var(--ease);
+}
+
+.title a:hover {
+  color: var(--accent-2);
+}
+
+.summary {
+  margin-top: var(--s-5);
+  max-width: 34ch;
+  color: var(--text-2);
+}
+
+.tags {
+  margin-block: var(--s-5);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tags li {
+  padding: 0.35rem 0.6rem;
+  font-family: var(--font-mono);
+  font-size: var(--fs-meta);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-2);
+  border: 1px solid var(--line);
+}
+
+@media (max-width: 899px) {
+  .row {
+    row-gap: var(--s-5);
+  }
+
+  .media,
+  .row[data-flipped='true'] .media {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+
+  .text,
+  .row[data-flipped='true'] .text {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .title {
+    font-size: var(--fs-h2);
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}

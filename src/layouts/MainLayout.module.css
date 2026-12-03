@@ -1,0 +1,26 @@
+.main {
+  min-height: 100svh;
+  outline: none;
+}
+
+.loading {
+  position: relative;
+  min-height: 60svh;
+}
+
+.loading::after {
+  content: '';
+  position: absolute;
+  left: var(--gutter);
+  top: calc(var(--header-h) + 2rem);
+  width: 3rem;
+  height: 2px;
+  background: var(--accent);
+  animation: grow 0.9s var(--ease) infinite alternate;
+}
+
+@keyframes grow {
+  to {
+    width: 9rem;
+  }
+}

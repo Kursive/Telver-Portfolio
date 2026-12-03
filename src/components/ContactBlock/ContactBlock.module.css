@@ -1,0 +1,115 @@
+.section {
+  padding-block: var(--s-10) var(--s-9);
+  border-top: 1px solid var(--line);
+}
+
+.section[data-variant='page'] {
+  border-top: 0;
+  padding-top: calc(var(--header-h) + var(--s-9));
+  min-height: 80svh;
+}
+
+.label {
+  color: var(--accent-2);
+}
+
+.title {
+  margin-top: var(--s-4);
+  max-width: 14ch;
+  font-size: var(--fs-xl);
+  letter-spacing: -0.05em;
+  line-height: 0.98;
+}
+
+.text {
+  margin-top: var(--s-5);
+  max-width: 44ch;
+  font-size: var(--fs-lead);
+  line-height: 1.35;
+  color: var(--text-2);
+}
+
+.rows {
+  margin-top: var(--s-8);
+  border-top: 1px solid var(--line-strong);
+}
+
+.copyItem {
+  position: relative;
+}
+
+.row {
+  display: grid;
+  width: 100%;
+  text-align: left;
+  grid-template-columns: minmax(7rem, 1fr) minmax(0, 8fr) auto;
+  align-items: center;
+  column-gap: var(--col-gap);
+  padding: clamp(1.1rem, 0.6rem + 2vw, 2.4rem) 0;
+  border-bottom: 1px solid var(--line-strong);
+  transition:
+    background-color var(--t-base) var(--ease),
+    padding var(--t-base) var(--ease);
+}
+
+.rowValue {
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 0.5rem + 3.2vw, 3.6rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  overflow-wrap: anywhere;
+  transition: color var(--t-base) var(--ease);
+}
+
+.arrow {
+  display: grid;
+  place-items: center;
+  width: clamp(2.75rem, 2rem + 2vw, 4rem);
+  height: clamp(2.75rem, 2rem + 2vw, 4rem);
+  border: 1px solid var(--line-strong);
+  transition:
+    background-color var(--t-base) var(--ease),
+    border-color var(--t-base) var(--ease),
+    transform var(--t-base) var(--ease);
+}
+
+.row:hover,
+.row:focus-visible {
+  background: color-mix(in srgb, var(--bg-2) 70%, transparent);
+  padding-inline: clamp(0.5rem, 1.5vw, 1.5rem);
+}
+
+.row:hover .rowValue,
+.row:focus-visible .rowValue {
+  color: var(--accent-2);
+}
+
+.row:hover .arrow,
+.row:focus-visible .arrow {
+  background: var(--accent);
+  border-color: var(--accent);
+  transform: rotate(45deg);
+}
+
+/* Copied: the box stays filled and upright so the check mark is not tilted */
+.row[data-state='done'] .arrow {
+  background: var(--accent);
+  border-color: var(--accent);
+  transform: none;
+}
+
+.row[data-state='done'] .rowValue {
+  color: var(--accent-2);
+}
+
+@media (max-width: 699px) {
+  .row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    row-gap: 0.6rem;
+  }
+
+  .rowLabel {
+    grid-column: 1 / -1;
+  }
+}

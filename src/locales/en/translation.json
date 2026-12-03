@@ -1,0 +1,430 @@
+{
+  "meta": {
+    "home": {
+      "title": "Vladimir Telver — design and marketing for business",
+      "description": "Portfolio of Vladimir Telver: design and marketing that help businesses stand out and attract clients. 10 years in design, landing pages for traffic, UI/UX, ad creatives."
+    },
+    "work": {
+      "title": "All works — Vladimir Telver",
+      "description": "Case studies by Vladimir Telver: landing pages for traffic, web design, newsletters and ad creatives."
+    },
+    "about": {
+      "title": "About — Vladimir Telver",
+      "description": "I help businesses stand out and attract clients through marketing and design. 10 years in design, worked with VseInstrumenti.ru, Riga-Life, Hasko, LAD and Eli-Estate; two years as a lead graphic designer at MEDSI."
+    },
+    "contact": {
+      "title": "Contact — Vladimir Telver",
+      "description": "Telegram @telverx, email vovatelver@gmail.com, Telegram channel, Instagram and Dprofile profile. Get in touch to discuss a project."
+    },
+    "notFound": {
+      "title": "Page not found — Vladimir Telver",
+      "description": "This page does not exist."
+    },
+    "projectSuffix": "Vladimir Telver"
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "main": "Main navigation",
+    "home": "Vladimir Telver — home",
+    "work": "All works",
+    "about": "About",
+    "contact": "Contact",
+    "menu": "Menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Site language",
+    "langRu": "Русский",
+    "langEn": "English"
+  },
+  "clients": {
+    "medsi": "MEDSI",
+    "vseinstrumenti": "VseInstrumenti.ru",
+    "rigalife": "Riga-Life",
+    "elistate": "Eli-Estate (MDI Group)",
+    "hasko": "Hasko",
+    "lad": "LAD",
+    "hardcore": "HARDCORE Media",
+    "greek": "GREEK Legend",
+    "momi": "MOMI",
+    "e1card": "E1CARD",
+    "targetpoint": "Target Point",
+    "vsesorta": "Vsesorta"
+  },
+  "hero": {
+    "eyebrow": "Portfolio",
+    "role": "Product design",
+    "tagline": "I package your business so clients understand why they should choose you",
+    "experienceLabel": "Experience",
+    "experienceYears": "10 years of experience in design and marketing",
+    "ctaWorks": "View work",
+    "ctaTelegram": "Message on Telegram",
+    "scroll": "Scroll",
+    "mediaAlt": "Portrait of designer Vladimir Telver in a black sweatshirt with a print",
+    "mediaAltStudio": "Designer Vladimir Telver in a dark studio, from a wide shot to a close-up of his face",
+    "clientsLabel": "My clients"
+  },
+  "intro": {
+    "label": "About",
+    "statement": "We do design and marketing. With design and marketing we raise your product’s average order value, bring out its strengths and make it clearer and simpler for the end user.",
+    "facts": [
+      {
+        "value": "10 years",
+        "text": "In design and marketing"
+      },
+      {
+        "value": "My clients",
+        "text": "VseInstrumenti.ru, Riga-Life, Eli-Estate (MDI Group), Hasko, LAD, MEDSI and others"
+      },
+      {
+        "value": "Healthcare & real estate",
+        "text": "Understanding of conversion and how design affects sales in these niches"
+      }
+    ]
+  },
+  "works": {
+    "label": "Work",
+    "title": "Case studies",
+    "sub": "Landing pages, websites, newsletters and ad creatives",
+    "all": "All work",
+    "view": "View project"
+  },
+  "aboutTeaser": {
+    "label": "About",
+    "title": "Design that works for the task",
+    "p1": "I’m Vladimir Telver. I help businesses stand out and attract clients through marketing and design.",
+    "p2": "I study the audience, its needs and the strengths of the business, turning them into clear offers and visual solutions for websites, presentations and advertising.",
+    "p3": "In 10 years in design I have worked with VseInstrumenti.ru, Riga-Life, Hasko, LAD and Eli-Estate. For two years I was a lead graphic designer at MEDSI. Today I combine design and marketing to help businesses find their clients.",
+    "videoLabel": "Video portrait of the designer",
+    "more": "More about me",
+    "contact": "Get in touch"
+  },
+  "about": {
+    "label": "About",
+    "title": "Graphics, product and business goals in one solution",
+    "p1": "I’m Vladimir Telver. I help businesses stand out and attract clients through marketing and design.",
+    "p2": "I study the audience, its needs and the strengths of the business, turning them into clear offers and visual solutions for websites, presentations and advertising.",
+    "p3": "In 10 years in design I have worked with VseInstrumenti.ru, Riga-Life, Hasko, LAD and Eli-Estate. For two years I was a lead graphic designer at MEDSI. Today I combine design and marketing to help businesses find their clients.",
+    "experienceTitle": "Experience",
+    "experiencePeriod": "10 years",
+    "experienceRole": "In design and marketing",
+    "experienceText": "I have 10 years of experience in design, and it is not limited to working inside companies. Today I combine design and marketing: I study the audience and the goals of the business and create visual solutions for websites, presentations and advertising. I also make covers for video ads and video content, visuals and covers for social media, advertising graphics and digital creatives for commercial and media tasks.",
+    "directionsTitle": "Focus areas",
+    "directions": [
+      {
+        "title": "Graphic design",
+        "text": "Visual communication: system, presentation, emphasis."
+      },
+      {
+        "title": "Web design & landing pages",
+        "text": "First screens, page structure, lead forms."
+      },
+      {
+        "title": "UI/UX & responsive versions",
+        "text": "Interfaces and mobile versions with their own logic."
+      },
+      {
+        "title": "Product design",
+        "text": "Connecting visual decisions with product and business goals."
+      },
+      {
+        "title": "Advertising & marketing",
+        "text": "Ad and digital creatives, covers for video ads and video content — built around business goals."
+      },
+      {
+        "title": "Product packaging",
+        "text": "I make a product and an offer clear to the customer, so it is obvious why to choose you."
+      },
+      {
+        "title": "Social media & presentations",
+        "text": "Visual materials and covers for social media, presentations."
+      },
+      {
+        "title": "Business & sales-channel analysis",
+        "text": "I look at which sales channels exist and which one works."
+      },
+      {
+        "title": "Marketing tools",
+        "text": "I select and connect the tools the task needs."
+      },
+      {
+        "title": "Processes & improvements",
+        "text": "I build the processes around the task and put improvements in place."
+      }
+    ],
+    "approachTitle": "Approach",
+    "approach": [
+      {
+        "title": "Business analysis",
+        "text": "We analyse which sales channels exist and which one works."
+      },
+      {
+        "title": "We connect the tools you need",
+        "text": "We select and connect what your task requires."
+      },
+      {
+        "title": "We build the processes",
+        "text": "We build the processes needed to get the task done."
+      },
+      {
+        "title": "We put improvements in place",
+        "text": "We put improvements in place so the task is carried through to a result."
+      }
+    ],
+    "clientsTitle": "My clients",
+    "ctaTitle": "Got a business or a project? I’ll review it for free",
+    "videoLabel": "Video portrait of the designer",
+    "dprofileCta": "View portfolio on Dprofile"
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Let's talk about your project",
+    "text": "Message me on Telegram or by email — tell me about the task and we will figure it out together.",
+    "telegram": "Telegram",
+    "email": "Email",
+    "ctaTelegram": "Message on Telegram",
+    "ctaEmail": "Send an email",
+    "telegramChannel": "Telegram channel",
+    "instagram": "Instagram",
+    "dprofile": "Dprofile"
+  },
+  "footer": {
+    "tagline": "I package your business so clients understand why they should choose you",
+    "navigation": "Navigation",
+    "contacts": "Contact",
+    "dprofile": "Profile on Dprofile",
+    "top": "Back to top",
+    "rights": "© {{year}} Vladimir Telver",
+    "telegramChannel": "Telegram channel"
+  },
+  "work": {
+    "label": "Portfolio",
+    "title": "All works",
+    "intro": "Landing pages, websites, newsletters and ad creatives — projects from the portfolio.",
+    "filterLabel": "Filter by discipline",
+    "all": "All",
+    "count_one": "{{count}} project",
+    "count_other": "{{count}} projects",
+    "emptyTitle": "Nothing here yet",
+    "emptyText": "There are no projects in this category yet.",
+    "reset": "Show all work",
+    "openCase": "Open the case on Dprofile"
+  },
+  "categories": {
+    "branding": "Branding",
+    "graphic": "Graphic design",
+    "marketing": "Marketing",
+    "digital": "Digital design",
+    "uiux": "UI/UX",
+    "web": "Web design"
+  },
+  "projectTypes": {
+    "landing": "Landing page",
+    "site-screens": "Website screens",
+    "creatives": "Vertical creatives 9:16",
+    "banners": "Banners",
+    "homepage": "Website home page",
+    "banners-site": "Banners and a site screen",
+    "email": "Email newsletters"
+  },
+  "notFound": {
+    "title": "This page does not exist",
+    "text": "The link may be outdated or contain a typo.",
+    "home": "Back to home",
+    "work": "View work"
+  },
+  "loading": "Loading…",
+  "projects": {
+    "riga-life": {
+      "summary": "Landing pages for traffic for a cottage community: desktop and mobile versions.",
+      "description": "A cottage community page with a lead form on the first screen, an advantages block in tabs and a section for sending documents to a messenger. Two section styles were prepared for the mobile version.",
+      "tags": [
+        "Landing pages",
+        "Real estate",
+        "Desktop",
+        "Mobile version"
+      ],
+      "blocks": {
+        "desktop-hero": {
+          "title": "Desktop — first screen",
+          "text": "An aerial photo of the community, a headline with the offer, a lead form and a column of short facts."
+        },
+        "desktop-reasons": {
+          "title": "Desktop — advantages",
+          "text": "A section with tabs such as “Community infrastructure” and “All utilities”; a list of leisure options over the photo."
+        },
+        "desktop-documents": {
+          "title": "Desktop — documents to a messenger",
+          "text": "A card with a form: the master plan, residents' contacts and a community overview are sent to a messenger."
+        },
+        "mobile-hero": {
+          "title": "Mobile — first screen",
+          "text": "A vertical composition: photo, headline, phone field and button, with four facts in a 2×2 grid below."
+        },
+        "mobile-reasons": {
+          "title": "Mobile — advantages",
+          "text": "Tabs turn into a horizontal strip and the list becomes a card under the slider. Two options: a light and a dark section."
+        },
+        "mobile-documents": {
+          "title": "Mobile — documents to a messenger",
+          "text": "Messenger choice, phone field and button in a single column. The same two styles."
+        }
+      },
+      "alt": {
+        "desktop-hero": "Desktop first screen of the Riga-Life landing page: aerial photo of a cottage community, headline and lead form",
+        "desktop-reasons": "Desktop advantages section of Riga-Life: tabs and a photo of the community's leisure area",
+        "desktop-documents": "Desktop section of Riga-Life with a form for sending documents to a messenger",
+        "mobile-hero": "Mobile first screen of Riga-Life: photo of houses, headline, phone field and button",
+        "mobile-a-reasons": "Mobile advantages section of Riga-Life on a light background",
+        "mobile-b-reasons": "Mobile advantages section of Riga-Life on a dark background",
+        "mobile-a-documents": "Mobile documents section of Riga-Life on a light background",
+        "mobile-b-documents": "Mobile documents section of Riga-Life on a dark background"
+      }
+    },
+    "hasko": {
+      "summary": "A repackaged website of a premium-segment construction company.",
+      "description": "A dark composition with a gold accent: a first screen with a large headline and a budget-calculation button, the project-or-estimate recalculation section in two takes, and a block about an app for following the build.",
+      "tags": [
+        "Web design",
+        "Real estate",
+        "Home page",
+        "Desktop"
+      ],
+      "blocks": {
+        "hero": {
+          "title": "First screen",
+          "text": "A dark photo of a house among pines, an uppercase headline, a gold budget button and a row of four statements at the bottom."
+        },
+        "estimate": {
+          "title": "Estimate recalculation section",
+          "text": "Three advantages with line icons on the left; a tablet and an estimate on a dark table with material samples on the right."
+        },
+        "estimate-2": {
+          "title": "Estimate recalculation section — second take",
+          "text": "The same section with a different treatment: a sans-serif headline, three advantages with line icons and messenger buttons for sending a project."
+        },
+        "app": {
+          "title": "App section",
+          "text": "A night photo of a house, a phone showing the build stages and four advantage cards in thin gold frames."
+        }
+      },
+      "alt": {
+        "hero": "First screen of the Hasko website: a modern house among pines by the water, a headline and a gold budget button",
+        "estimate": "Estimate recalculation section of the Hasko website: three advantages, a tablet with a house and an estimate on a dark table",
+        "estimate-2": "Second take on the estimate recalculation section of the Hasko website: a headline, three advantages, a tablet with a house and an estimate on a dark background, messenger buttons below",
+        "app": "App section of the Hasko website: a night photo of a house, a phone showing build stages and four advantage cards"
+      }
+    },
+    "lad": {
+      "summary": "A series of vertical 9:16 and 4:5 layouts for targeted advertising.",
+      "description": "Twelve vertical 9:16 creatives for LAD. The common base is a modern house and a call-to-action button at the bottom; typography, background colour, the house photo and the wording change from one creative to the next.",
+      "tags": [
+        "Graphic design",
+        "Marketing",
+        "9:16 format"
+      ],
+      "blocks": {
+        "formats": {
+          "title": "9:16 format",
+          "text": "Twelve creatives on one board: light and dark palettes, serif, grotesque and a calligraphic accent, different photos of houses."
+        },
+        "selected": {
+          "title": "Selected creatives",
+          "text": "Four creatives larger, so the text can be read and the details seen."
+        },
+        "mockup": {
+          "title": "Creatives on smartphone screens",
+          "text": "Two creatives in a mockup: how the vertical format looks on a phone screen."
+        }
+      },
+      "alt": {
+        "cover": "Four vertical LAD creatives in a row: blue, grey, light-blue and beige backgrounds with a headline about a modern house in Minsk",
+        "formats": "A board of twelve vertical 9:16 LAD creatives with different house photos and headlines",
+        "banner-1": "LAD creative on a light background: the headline \"18 months from design to move-in\", a woman with a child by a pool and a button at the bottom",
+        "banner-2": "LAD creative on a blue background: a bold headline about a modern house in Minsk and a house in evening light",
+        "banner-3": "LAD creative on a pale sky: a serif headline and a house among autumn grasses",
+        "banner-4": "LAD creative on a sunset sky: the calligraphic word \"Построим\", a headline and a house with glass walls",
+        "mockup": "Two smartphones on a wooden table showing LAD creatives"
+      }
+    },
+    "eli-estate": {
+      "summary": "Design and marketing materials for a premium country-living community.",
+      "description": "Three horizontal 2:1 layouts and the first screen of the website. In the first banner, a dark left side with a logo and a large headline fades into a sunny landscape with a pond; in the second, a dark part with the logo, a headline and two short notes, and a photo of a house by the water on the right; in the third, a glass award stands on moss among fir branches. The website first screen is built around a photo of a house on a pond shore: a header with the logo, menu and contacts, a headline with two buttons and a row of key figures at the bottom.",
+      "tags": [
+        "Graphic design",
+        "Marketing",
+        "Web design",
+        "2:1 format"
+      ],
+      "blocks": {
+        "site-first-screen": {
+          "title": "Website first screen",
+          "text": "A header with the logo, menu and contacts, a photo of a house by the water, a headline with two buttons and a row of key figures at the bottom."
+        },
+        "banner-best": {
+          "title": "Banner with the logo",
+          "text": "The \"Eli Estate — a project of MDI group\" logo at the top, a headline and a caption on the dark part, a bright landscape on the right: the dark side fades smoothly into light."
+        },
+        "banner-award": {
+          "title": "Banner with a glass award",
+          "text": "An award on moss among fir branches and cones in soft side light; the headline and a caption on the left."
+        },
+        "banner-800m": {
+          "title": "Banner with a house by the water",
+          "text": "A dark left side with the logo, a headline and two short notes; on the right, a photo of a house on a pond shore."
+        }
+      },
+      "alt": {
+        "cover": "Eli-Estate banner: a logo and a large headline on the dark part, a sunny landscape with a pond and pines on the right",
+        "banner-best": "Eli-Estate banner: a logo, the headline \"The best village to reboot from the city\" on a dark background and a sunny landscape with a pond and pines",
+        "banner-award": "Eli-Estate banner: a glass award dated 2024 on moss among fir branches and cones, with the headline on the left",
+        "site-first-screen": "Eli-Estate website first screen: a photo of a house by a pond among fir trees, a headline, two buttons and a row of key figures at the bottom",
+        "banner-800m": "Eli-Estate banner: a logo, a headline and notes on the dark left side, a house by a turquoise pond among firs on the right"
+      }
+    },
+    "brand-agency": {
+      "summary": "The home page of a digital agency website: first screen, advantages, services, cases and a request form.",
+      "description": "A long single-page layout in a dark theme with red and green accents: a large headline, a block of round and elongated shapes, a services text, a grid of cases, a request form and a footer.",
+      "tags": [
+        "Web design",
+        "UI/UX",
+        "Desktop"
+      ],
+      "blocks": {
+        "page": {
+          "title": "The whole page",
+          "text": "The full layout top to bottom: the first screen, the \"We solve business problems\" block, the services description, a grid of cases, a request form and a footer."
+        }
+      },
+      "alt": {
+        "cover": "First screen of the Brand&Agency digital agency website layout: navigation, a large \"Digital-агентство\" headline and an office photo on a dark background",
+        "page": "The whole Brand&Agency digital agency website layout: first screen, a block of circles with advantages, services text, a grid of cases, a request form and a footer"
+      }
+    },
+    "medsi-smartmed": {
+      "summary": "Two MEDSI email newsletters about the SmartMed app: online payment and a vitamin D test.",
+      "description": "Two emails from the MEDSI clinic network to patients about the SmartMed app. The first is about online payment: cards with advantages, appointments without visiting the registration desk, a block on payment security and a reminder to turn on notifications. The second is about a vitamin D test: a bright header with a sun, three \"How to buy\" steps and an app screen. Both emails end with App Store and Google Play buttons with QR codes and a footer with social links.",
+      "tags": [
+        "Graphic design",
+        "Email newsletters",
+        "Digital design"
+      ],
+      "blocks": {
+        "emails": {
+          "title": "Two emails",
+          "text": "On the left, the email about online payment in SmartMed; on the right, about the vitamin D test. A shared header with the MEDSI and SmartMed logos, the brand turquoise and the same footer."
+        }
+      },
+      "alt": {
+        "cover": "Two MEDSI email newsletters about the SmartMed app side by side: an online payment email and a vitamin D test email",
+        "email-payment": "MEDSI email \"Pay with SmartMed\": a header with logos, cards with advantages, blocks about appointments without the registration desk and payment security, App Store and Google Play buttons with QR codes",
+        "email-vitamin-d": "MEDSI email about a vitamin D test in the SmartMed app: a green and yellow header with a sun, three \"How to buy\" steps, an app screen and app store buttons"
+      }
+    }
+  },
+  "copy": {
+    "done": "Copied!",
+    "hint": "Copy email address",
+    "error": "Couldn't copy automatically. Please copy the address manually:"
+  },
+  "marquee": "ART DIRECTION · GRAPHIC DESIGN · DIGITAL DESIGN · DOPPELGANGER"
+}

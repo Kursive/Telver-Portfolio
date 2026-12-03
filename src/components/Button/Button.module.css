@@ -1,0 +1,102 @@
+.btn {
+  --h: 3.25rem;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  min-height: var(--h);
+  padding: 0 0.5rem 0 1.4rem;
+  font-family: var(--font-mono);
+  font-size: var(--fs-ui);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1;
+  white-space: nowrap;
+  max-width: 100%;
+  border: 1px solid transparent;
+  overflow: hidden;
+  isolation: isolate;
+  transition:
+    background-color var(--t-base) var(--ease),
+    border-color var(--t-base) var(--ease),
+    color var(--t-base) var(--ease);
+}
+
+.text {
+  position: relative;
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  width: calc(var(--h) - 1.1rem);
+  height: calc(var(--h) - 1.1rem);
+  background: color-mix(in srgb, var(--text) 14%, transparent);
+  transition:
+    transform var(--t-base) var(--ease),
+    background-color var(--t-base) var(--ease),
+    color var(--t-base) var(--ease);
+}
+
+.btn:hover .icon,
+.btn:focus-visible .icon {
+  transform: translateX(3px);
+}
+
+.primary {
+  background: var(--accent);
+  color: var(--text);
+}
+
+.primary:hover {
+  background: var(--accent-hover);
+}
+
+.primary:active {
+  background: color-mix(in srgb, var(--accent) 80%, black);
+}
+
+.ghost {
+  border-color: var(--line-strong);
+  color: var(--text);
+  background: color-mix(in srgb, var(--bg) 35%, transparent);
+  backdrop-filter: blur(6px);
+}
+
+.ghost:hover {
+  border-color: var(--accent-2);
+  color: var(--accent-2);
+}
+
+.ghost:hover .icon {
+  background: color-mix(in srgb, var(--accent-2) 22%, transparent);
+}
+
+/* Confirmation state (e.g. address copied): accent border + filled check, no icon slide */
+.btn[data-state='done'] {
+  border-color: var(--accent-2);
+  color: var(--accent-2);
+}
+
+.btn[data-state='done'] .icon {
+  background: var(--accent);
+  color: var(--text);
+  transform: none;
+}
+
+@media (max-width: 599px) {
+  .btn {
+    --h: 3.5rem;
+  }
+}
+
+/* Very narrow phones: let a long label wrap instead of pushing the page wider than the screen */
+@media (max-width: 400px) {
+  .btn {
+    white-space: normal;
+    line-height: 1.25;
+    padding-block: 0.4rem;
+    text-align: left;
+  }
+}

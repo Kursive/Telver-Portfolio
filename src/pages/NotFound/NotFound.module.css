@@ -1,0 +1,33 @@
+.section {
+  min-height: 100svh;
+  padding-top: calc(var(--header-h) + var(--s-8));
+  padding-bottom: var(--s-9);
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: var(--s-4);
+}
+
+.code {
+  font-size: clamp(6rem, 3rem + 20vw, 20rem);
+  letter-spacing: -0.07em;
+  line-height: 0.85;
+  color: transparent;
+  -webkit-text-stroke: 1px var(--accent);
+}
+
+.title {
+  font-size: var(--fs-h2);
+}
+
+.text {
+  color: var(--text-2);
+  max-width: 40ch;
+}
+
+.actions {
+  margin-top: var(--s-4);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}

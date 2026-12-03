@@ -1,0 +1,27 @@
+.media {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+/* The face sits in the upper-middle of the frame: when the viewport is wider
+   than 16:9 we crop from the bottom, never from the top. */
+.poster,
+.video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 0%;
+}
+
+.video {
+  opacity: 0;
+  transition: opacity 700ms var(--ease);
+}
+
+.video[data-ready='true'] {
+  opacity: 1;
+}

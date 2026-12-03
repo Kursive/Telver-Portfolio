@@ -1,0 +1,79 @@
+.section {
+  padding-block: var(--s-9) var(--s-10);
+  border-top: 1px solid var(--line);
+  background: var(--bg-2);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--col-gap);
+  align-items: center;
+}
+
+.media {
+  grid-column: 1 / 6;
+}
+
+/* Offset outline behind the portrait: the only decorative accent in this block */
+.frame {
+  position: relative;
+}
+
+.frame::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  transform: translate(clamp(0.6rem, 1.4vw, 1.6rem), clamp(0.6rem, 1.4vw, 1.6rem));
+  border: 1px solid var(--accent);
+  pointer-events: none;
+}
+
+.text {
+  grid-column: 7 / 13;
+}
+
+.label {
+  color: var(--accent-2);
+}
+
+.title {
+  margin-top: var(--s-4);
+  font-size: var(--fs-h2);
+}
+
+.lead {
+  margin-top: var(--s-6);
+  max-width: 40ch;
+  font-size: var(--fs-lead);
+  line-height: 1.35;
+}
+
+.body {
+  margin-top: var(--s-4);
+  max-width: 46ch;
+  color: var(--text-2);
+}
+
+.actions {
+  margin-top: var(--s-7);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+@media (max-width: 899px) {
+  .media,
+  .text {
+    grid-column: 1 / -1;
+  }
+
+  .media {
+    max-width: 30rem;
+    padding-right: clamp(0.6rem, 1.4vw, 1.6rem);
+  }
+
+  .text {
+    margin-top: var(--s-8);
+  }
+}

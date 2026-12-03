@@ -1,0 +1,208 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  height: 100svh;
+  min-height: 640px;
+  overflow: clip;
+  background: var(--bg);
+}
+
+.media {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  transform-origin: 50% 25%;
+  will-change: transform, opacity;
+}
+
+/* Scrims that keep text legible: top for the header, bottom for the name, sides for the columns */
+.shade {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 34% 40% at 88% 72%, rgb(11 10 16 / 0.78) 0, rgb(11 10 16 / 0) 100%),
+    linear-gradient(to bottom, rgb(11 10 16 / 0.72) 0, rgb(11 10 16 / 0) 20%),
+    linear-gradient(to top, var(--bg) 0, rgb(11 10 16 / 0.9) 12%, rgb(11 10 16 / 0.35) 34%, rgb(11 10 16 / 0) 52%),
+    linear-gradient(to right, rgb(11 10 16 / 0.6) 0, rgb(11 10 16 / 0) 30%, rgb(11 10 16 / 0) 70%, rgb(11 10 16 / 0.6) 100%);
+}
+
+.inner {
+  container-type: inline-size;
+  position: relative;
+  height: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding: calc(var(--header-h) + 1.25rem) var(--gutter) clamp(0.75rem, 2.2vh, 1.75rem);
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-template-rows: auto 1fr auto;
+  column-gap: var(--col-gap);
+}
+
+.eyebrow {
+  grid-column: 1 / 8;
+  grid-row: 1;
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-2);
+}
+
+/* --- bottom-left: role + positioning + CTAs ------------------------------------ */
+.lead {
+  grid-column: 1 / 5;
+  grid-row: 2;
+  align-self: end;
+  padding-bottom: clamp(1.25rem, 3.2vh, 2.5rem);
+}
+
+.tagline {
+  margin-block: 0.9rem 1.6rem;
+  max-width: 21ch;
+  font-size: clamp(1.1rem, 0.7rem + 1.05vw, 1.75rem);
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  color: var(--text);
+  text-wrap: balance;
+}
+
+.ctas {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.6rem;
+  width: max-content;
+  max-width: 100%;
+}
+
+.ctas > * {
+  justify-content: space-between;
+}
+
+/* --- bottom-right: confirmed facts ----------------------------------------------
+   Two groups separated by a hairline: where the designer works, and which brands. */
+.facts {
+  grid-column: 10 / 13;
+  grid-row: 2;
+  align-self: end;
+  display: grid;
+  padding-bottom: clamp(1.25rem, 3.2vh, 2.5rem);
+}
+
+.fact {
+  display: grid;
+  gap: 0.6rem;
+  padding-block: 1rem;
+  border-top: 1px solid var(--line-strong);
+}
+
+.facts dd {
+  margin: 0;
+}
+
+.role {
+  display: block;
+  font-size: clamp(1.05rem, 0.8rem + 0.55vw, 1.4rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.brandList {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(3, auto);
+  grid-template-columns: repeat(2, max-content);
+  column-gap: clamp(1.25rem, 2.4vw, 2.75rem);
+  row-gap: 0.4rem;
+  font-size: var(--fs-small);
+  line-height: 1.35;
+  color: var(--text);
+}
+
+.brandList li {
+  white-space: nowrap;
+}
+
+/* --- the name, edge to edge ------------------------------------------------------- */
+.name {
+  grid-column: 1 / -1;
+  grid-row: 3;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.28em;
+  padding-top: clamp(0.5rem, 1.6vh, 1.2rem);
+  border-top: 1px solid var(--line-strong);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: calc(100cqw / 11.7);
+  letter-spacing: -0.045em;
+  line-height: 1.02;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* --- phones and narrow windows: a tall portrait stage with the text stacked below the face --- */
+@media (max-width: 899px) {
+  .hero {
+    min-height: 600px;
+  }
+
+  .inner {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr auto auto auto;
+    padding-top: calc(var(--header-h) + 0.75rem);
+  }
+
+  .eyebrow {
+    display: none;
+  }
+
+  .name {
+    grid-column: 1;
+    grid-row: 2;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 0;
+    padding-top: 0.75rem;
+    font-size: calc(100cqw / 6.3);
+    line-height: 0.98;
+  }
+
+  .lead {
+    grid-column: 1;
+    grid-row: 3;
+    padding-block: 1rem 0.5rem;
+  }
+
+  .tagline {
+    margin-block: 0.5rem 1.1rem;
+    max-width: 30ch;
+    font-size: 1.02rem;
+  }
+
+  .ctas {
+    width: 100%;
+  }
+
+  .ctas > a,
+  .ctas > button {
+    --h: 3rem;
+  }
+
+  .facts {
+    grid-column: 1;
+    grid-row: 4;
+    padding: 0.5rem 0 0.25rem;
+  }
+
+  .fact {
+    padding-block: 0.75rem;
+  }
+
+  .brandsRow {
+    display: none;
+  }
+}

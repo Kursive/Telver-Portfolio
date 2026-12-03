@@ -1,0 +1,90 @@
+.wrap {
+  position: relative;
+  display: inline-flex;
+  max-width: 100%;
+}
+
+.inlineWrap {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Two labels in the same grid cell → the control keeps the width of the longer one */
+.swap {
+  display: inline-grid;
+  align-items: center;
+  justify-items: start;
+}
+
+.a,
+.b {
+  grid-area: 1 / 1;
+  transition:
+    opacity var(--t-base) var(--ease),
+    transform var(--t-base) var(--ease);
+}
+
+.b {
+  opacity: 0;
+  transform: translateY(0.6em);
+}
+
+.swap[data-on='true'] .a {
+  opacity: 0;
+  transform: translateY(-0.6em);
+}
+
+.swap[data-on='true'] .b {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.doneInline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--accent-2);
+}
+
+/* Manual-copy hint, shown only if the browser refused clipboard access */
+.fallback {
+  position: absolute;
+  z-index: 20;
+  top: 100%;
+  left: 0;
+  margin-top: 0.6rem;
+  width: max-content;
+  max-width: min(26rem, calc(100vw - 2 * var(--gutter)));
+  padding: 0.8rem 1rem;
+  font-family: var(--font-text);
+  font-size: var(--fs-small);
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.45;
+  text-transform: none;
+  text-align: left;
+  white-space: normal;
+  color: var(--text-2);
+  background: var(--bg-2);
+  border: 1px solid var(--line-strong);
+  border-left: 2px solid var(--accent);
+  border-radius: 0.5rem;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+}
+
+.addr {
+  display: inline-block;
+  margin-top: 0.15rem;
+  font-family: var(--font-mono);
+  color: var(--text);
+  overflow-wrap: anywhere;
+  user-select: all;
+  -webkit-user-select: all;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .a,
+  .b {
+    transform: none !important;
+  }
+}

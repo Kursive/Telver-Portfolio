@@ -1,0 +1,52 @@
+.switch {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: var(--fs-ui-sm);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+}
+
+.item {
+  display: inline-flex;
+  align-items: center;
+}
+
+.sep {
+  color: var(--line-strong);
+  padding-inline: 0.1rem;
+}
+
+.btn {
+  position: relative;
+  min-width: 2.75rem;
+  min-height: 2.75rem; /* comfortable touch target */
+  display: grid;
+  place-items: center;
+  color: var(--text-2);
+  transition: color var(--t-base) var(--ease);
+}
+
+.btn::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 0.55rem;
+  width: 0.9rem;
+  height: 2px;
+  background: var(--accent);
+  transform: translateX(-50%) scaleX(0);
+  transition: transform var(--t-base) var(--ease);
+}
+
+.btn:hover {
+  color: var(--text);
+}
+
+.btn[aria-pressed='true'] {
+  color: var(--text);
+}
+
+.btn[aria-pressed='true']::after {
+  transform: translateX(-50%) scaleX(1);
+}

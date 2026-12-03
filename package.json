@@ -1,0 +1,39 @@
+{
+  "name": "telver-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Personal portfolio website of Vladimir Telver — designer",
+  "scripts": {
+    "dev": "vite",
+    "dev:classic": "vite --mode classic",
+    "build": "tsc --noEmit && vite build",
+    "build:classic": "tsc --noEmit && vite build --mode classic",
+    "build:all": "npm run build && npm run build:classic",
+    "preview": "vite preview",
+    "preview:classic": "vite preview --mode classic --port 4174",
+    "typecheck": "tsc --noEmit",
+    "media:video": "bash scripts/optimize-video.sh",
+    "media:images": "python3 scripts/optimize-images.py"
+  },
+  "dependencies": {
+    "@fontsource-variable/jetbrains-mono": "^5.3.0",
+    "@fontsource-variable/onest": "^5.3.1",
+    "@fontsource-variable/unbounded": "^5.3.0",
+    "framer-motion": "^12.43.0",
+    "i18next": "^26.5.12",
+    "lucide-react": "^1.66.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-i18next": "^17.1.9",
+    "react-router-dom": "^7.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "typescript": "~5.9.3",
+    "vite": "^8.3.5"
+  }
+}

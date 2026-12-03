@@ -1,0 +1,18 @@
+.word {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.mask {
+  display: inline-block;
+  overflow: hidden;
+  /* room for descenders / glyph overshoot so the mask never clips them */
+  padding-block: 0.08em 0.12em;
+  margin-block: -0.08em -0.12em;
+  vertical-align: top;
+}
+
+.char {
+  display: inline-block;
+  will-change: transform;
+}

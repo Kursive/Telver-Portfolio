@@ -1,0 +1,94 @@
+.marquee {
+  --dur: 130s; /* one full loop — roughly 40–50 px/s: calm, never a blur */
+  --gap: clamp(1rem, 0.7rem + 1.2vw, 2rem);
+  position: relative;
+  overflow: hidden;
+  padding-block: clamp(0.85rem, 0.6rem + 0.8vw, 1.3rem);
+  border-block: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: var(--fs-meta);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  line-height: 1.2;
+  white-space: nowrap;
+  color: var(--text-2);
+  user-select: none;
+  pointer-events: none;
+  /* soft edges so the text melts into the page instead of being cut by the viewport */
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 clamp(1.5rem, 8vw, 7rem), #000 calc(100% - clamp(1.5rem, 8vw, 7rem)), transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 clamp(1.5rem, 8vw, 7rem), #000 calc(100% - clamp(1.5rem, 8vw, 7rem)), transparent);
+}
+
+.marquee[data-flush='true'] {
+  border-bottom: 0;
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  animation: slide var(--dur) linear infinite;
+  will-change: transform;
+}
+
+.marquee[data-reverse='true'] .track {
+  animation-direction: reverse;
+}
+
+.group {
+  display: flex;
+  flex: none;
+}
+
+.item {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+}
+
+.item > span {
+  padding-right: var(--gap);
+}
+
+.dot {
+  color: var(--accent-2);
+}
+
+.accent {
+  color: var(--text);
+}
+
+@keyframes slide {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (min-width: 900px) {
+  .marquee {
+    font-size: var(--fs-ui);
+  }
+}
+
+@media (max-width: 599px) {
+  .marquee {
+    --dur: 100s;
+    letter-spacing: 0.12em;
+  }
+}
+
+/* Reduced motion: no movement at all — the phrase is simply shown, centred */
+@media (prefers-reduced-motion: reduce) {
+  .marquee {
+    display: flex;
+    justify-content: center;
+  }
+
+  .track {
+    animation: none !important;
+    will-change: auto;
+  }
+}
